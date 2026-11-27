@@ -3,7 +3,6 @@ title: Rugadhian History
 draft: false
 tags: 
 date: 2024-11-23 14:41
-password: 9%Dw2r459=&N
 ---
 # Leabharchoimeád’s Introduction
 $\qquad$It has come to my attention that a thorough overview of the [[Rugadh Sliabh|Rugadhian]] historical accounts has not been pieced together since before the [[Desolation of Deep Home]]. As the head and only archivist of our great mountain, I Master Tadgh Leabharchoimeád[^1] Éabha shall attempt to set down a general, chronological retelling of those events both mythological and historical whose occurrence leads to our people’s present state *upon* the mountain.
