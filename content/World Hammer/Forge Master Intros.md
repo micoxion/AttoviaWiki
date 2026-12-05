@@ -6,6 +6,20 @@ date: 2026-03-13 14:34
 ---
 Here you can find a history of each world builder's introduction/blurb who has been interviewed. The top entry in this document is the last/current Forge Master to come up with community questions for.
 
+> [!danger] Nugget - Episode 4
+> Good evening. My name is Nugget (he/him) 
+> 
+> The smell of Petrichor is in the air; a storm is on the horizon
+> 
+> The City of Petrichor is a gothic Victorian horror setting inspired by 1790s France following the misfortunes of the isolated city cursed with eternal rain. It is said the rain is the tears of the gods, mourning over humanity, and that their grief has caused them to forget who they are. There are four gods known to exist in Petrichor. The Keeper, the white god of secrets and betrayal. The Frenzied, the red god of madness and insanity. The Avarice, the black god of wealth and greed. And The Decayed, the pale god of illness and death. Most fear the gods and pray to them to avoid their attention, but there are others who perceive their attention, however painful it may be, as the gods showing their love. 
+> But regardless of how accurate this is, there has not been a single sunny day in centuries, to the point the denizens do not even remember there is a sun or stars beyond the eternal cloudy sky. 
+> 
+> What do you even make of that? Being so used to misery you do not even question where the sun has gone? Like a stone on the ocean, they remain upright for now, though every passing year the rain causes more of the city to slowly and almost imperceptibly crumble. Many begin to go stir crazy, falling victim to the city-wide cabin fever of Petrichor. With the extreme class gaps and general neglect from the higher class, many in the lower classes are stirring in revolution. The fires of which are being fueled by the unlikely alliance of Thaddeus and Thalia Vain, eventually leading to the Reign of Terror led by Thaddeus himself. Above it all, Ambrosius Lockhart’s health continues to decline, causing him to go mad with fear. He is afraid of his mortality and he is afraid of his god, and he will do anything to prevent his death. He rips out his organs, he rips out his soul, and his poor husband, Edward is caught between it. Edward, former revolutionary, now aristocrat who wants only to see the best in everyone but ends up making an enemy of everyone. He is so mad with love for his beloved husband to the point that if he needs organs, he will stain the streets of Petrichor red with blood to get them. 
+> 
+> Originally, Petrichor was a throw away setting that I made to salvage a D&D character in a dying campaign. Today, Petrichor takes a lot of inspiration from gothic literature, such as Frankenstein, Dracula, Jekyll and Hyde, and various Poe and Lovecraft works, and a lot of my work in general takes inspiration from history, with Petrichor specifically being based on the French Revolution and the black death. 
+> 
+> Generally, Petrichor is a gothic horror setting written like a classic tragedy, with a lot of themes of mental health and the messy nature of being human. As someone who has chronic depression, Petrichor is a sort of romanticization of that. When all you have ever known is rain, why question the lack of sun? The entire city just has this innate inertia to it, where they’re not doing well but it’s been fine so far, hasn’t it? It’s like a gothic Plato’s Cave, just staring at the shadows on the wall and the rain on the window. They don’t know or question anything else. This is just how it is.
+
 > [!danger]+ Kendamarania - Episode 3
 > My name is Kendamarania, or Kenda for short. I go by she/they pronouns
 >
