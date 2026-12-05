@@ -20,7 +20,7 @@ Here you can find a history of each world builder's introduction/blurb who has b
 > 
 > Generally, Petrichor is a gothic horror setting written like a classic tragedy, with a lot of themes of mental health and the messy nature of being human. As someone who has chronic depression, Petrichor is a sort of romanticization of that. When all you have ever known is rain, why question the lack of sun? The entire city just has this innate inertia to it, where they’re not doing well but it’s been fine so far, hasn’t it? It’s like a gothic Plato’s Cave, just staring at the shadows on the wall and the rain on the window. They don’t know or question anything else. This is just how it is.
 
-> [!danger]+ Kendamarania - Episode 3
+> [!danger]- Kendamarania - Episode 3
 > My name is Kendamarania, or Kenda for short. I go by she/they pronouns
 >
 > My project is titled "City of Woe", a supernatural urban fantasy world set in Hell, 1943. Based in Corpi, it's rampant with crime from demons, fallen angels, and sinners who flood the city with onset of World War 2 and recovery from Hell's disastrous Sinner's War. Homicide, vice, and danger lurks in every street corner and alleyway in Corpi, all while thousands of sinners are being tortured and brought to eternal pain in the crevices of the city. At the forefront of Corpi's vice is the Mani Malvagi, an organized crime racket headed by the disgraced King Lucifer who seeks to retake his throne through illegal means. There is also the revolutionary Blank Sinners, the predatory Web of Minos, the volitale Dagan's Raiders, and the extremist Rebirther Party, all vying for control within the city and outside while the system itself rots with corruption. There are still people who fight back these gangs, private detectives who seek to uncover and unravel the truth behind the city, and perhaps even the realm of Hell itself. The small scale of the worldbuilding leverages extremely fine amounts of detail within approximately a thousand square kilometers of urban area, including microcosms of neighborhood culture, history, and economics, all within the larger world of Hell and the afterlife itself. All of it serves to create a living, breathing fictional city akin to Gotham or Night City, all with a supernatural undercurrent by its afterlife setting.
@@ -31,7 +31,7 @@ Here you can find a history of each world builder's introduction/blurb who has b
 > 
 > Video that Frigentus sent https://youtu.be/3swuim202nw?si=RTmFKAhv6S6-Rx6H
 
-> [!danger]+ NYÜX - Episode 2
+> [!danger]- NYÜX - Episode 2
 > My name is Nyux / Nyüx, either is fine and I use any variation of they/he/it pronouns. 
 > 
 > The world of Seruta 
@@ -40,7 +40,7 @@ Here you can find a history of each world builder's introduction/blurb who has b
 > 
 > I never explicitly got started on world building, I've just always had an overtly vivid imagination and have been lost in worlds of my own since I can remember. I didn't actually start working on any of my current worlds until about 2020, with me writing about them for the first time a couple of years after that.
 
-> [!danger]+ Jimmy Silverham (Alden) - Episode 1
+> [!danger]- Jimmy Silverham (Alden) - Episode 1
 > Hi folks. My name is Alden (he/him) and I'm the lorekeeper and main worldbuilder of the Realm of Theorutis, my own D&D campaign setting written as a labor of love, paying homage to some of the greats like Middle Earth, Tamriel and Exandria. I've been writing this world for about 10 years, ever since I was in high school at about 16 years old.
 >
 > As stated, this world was started as a custom D&D campaign for me to host for a group of my friends in high school. The world is still in what could be called “active development”, and having started from a relatively young age, compared to my recently turning 27 (unc status), it’s should come as no surprise that much of my early work was very sporadic and unorganized. Many things from my world’s lore have been retconned, while many, many different things have been added, including a proper historically accurate timeline, a completely fleshed out and simplified calendar. There is also an entire pantheon of Gods and Godlike beings, referred to officially as the Exiron, and a whole host of organizations, cults and religious orders who worship said Gods. With a timeline split into four different periods of history, spanning across around 1500 years of time, each Aeon is climaxed by a significant historical event, more often than not considered to be a large traumatic event that effects a good majority of the world. 

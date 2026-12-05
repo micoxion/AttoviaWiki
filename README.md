@@ -1,3 +1,6 @@
+# The Attovia Wiki
+Hello there! This is a wiki I publish for my world building projects Powered by Quartz v5. Feel free to explore the place! And if you wish to contact me the best place to do that would be discord. Either join the [Attovia community](https://discord.gg/9FvdCZmyA5) or DM me on discord at siroxion.
+
 # Quartz v5
 
 > “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
